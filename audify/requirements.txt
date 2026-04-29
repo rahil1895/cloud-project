@@ -1,0 +1,6 @@
+flask
+gTTS
+pymongo
+cloudinary
+python-dotenv
+gunicorn
